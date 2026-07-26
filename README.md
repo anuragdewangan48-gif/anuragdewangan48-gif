@@ -4,7 +4,7 @@ I am a Computer Science and Engineering student. I am passionate about software 
 
 ## 🚀 About Me
 - 🎯 Focused on building solid fundamentals in programming and data structures.
-- 🌐 Exploring international research fellowships (like MITACS & TEEP) and open-source contributions.
+- 🌐 Exploring  research fellowships  and open-source contributions.
 - 🎮 Fun Fact: In my free time, I love diving into action video games and anime!
 
 ## 🛠️ Tech Stack & Skills
