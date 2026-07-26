@@ -16,7 +16,7 @@
       <h3>🚀 Core Focus</h3>
       <ul>
         <li>🎯 Mastering Data Structures & Core Algorithms.</li>
-        <li>🌐 Profiling for Global Fellowships (MITACS/TEEP).</li>
+        <li>🌐 Profiling for Research Fellowships.</li>
         <li>💻 Crafting robust Software & Systems.</li>
       </ul>
     </td>
