@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Anurag! 👋
 
-<!--
-**anuragdewangan48-gif/anuragdewangan48-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science and Engineering student. I am passionate about software development, technical problem-solving, and exploring global research opportunities.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎯 Focused on building solid fundamentals in programming and data structures.
+- 🌐 Exploring international research fellowships (like MITACS & TEEP) and open-source contributions.
+- 🎮 Fun Fact: In my free time, I love diving into action video games and anime!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack & Skills
+- **Languages:** C++, Python, HTML, CSS
+- **Tools & Platforms:** Git, GitHub, Linux
+- **Interests:** Software Engineering, Data Analytics, Technology Troubleshooting
+
+## 📈 GitHub Stats
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuragdewangan48-gif&show_icons=true&theme=radial&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuragdewangan48-gif&layout=compact&theme=radial)
+
+---
+*“Small steps taken at the right time compound to build something big.”*
